@@ -1,5 +1,5 @@
    #1
- - Configure application.propertie, app.properties and .gitignore.#1
+   Configure application.propertie, app.properties and .gitignore.#1
  - create a model, repo, and service for todoList. 
  - Create a model, repo, and service for task.
  - Create seed runner for atleast one task and todoList.
