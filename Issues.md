@@ -6,3 +6,7 @@
  - Create a Rest controller for todolist with for HTTP request of GET, POST, PUT, DELETE.
  - Create a Rest controller for task with for HTTP request of GET, POST, PUT, DELETE.
 
+
+#### To-do List In an Issue
+- [x] @RickCogley Work on issue #2. 
+- [x] @sjoseph11236 Configure application.propertie, app.properties and .gitignore.#1
